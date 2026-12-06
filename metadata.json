@@ -1,0 +1,8 @@
+{
+  "name": "نلا شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نلا شاپ — فروش آنلاین انواع پوشاک زنانه و دخترانه،",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F6F1EA"/>
+  <ellipse cx="200" cy="346" rx="108" ry="14" fill="#E3D7C8"/>
+  <!-- Preppy V-neck knit vest -->
+  <path d="M142 86 L108 100 C122 156 122 198 112 224 L112 316 C152 324 248 324 288 316 L288 224 C278 198 278 156 292 100 L258 86 L200 182 Z" fill="#D8C8B4" stroke="#6E5A45" stroke-width="3" stroke-linejoin="round"/>
+  <!-- V-neck trim -->
+  <path d="M142 86 L200 182 L258 86 L246 82 L200 162 L154 82 Z" fill="#EFE6D9" stroke="#6E5A45" stroke-width="2"/>
+  <path d="M148 84 L200 172 L252 84" stroke="#5B6D5B" stroke-width="3.5" fill="none"/>
+  <!-- Argyle / diamond knit pattern -->
+  <g stroke="#8C765E" stroke-width="1.8" fill="none" opacity="0.55">
+    <polygon points="164,210 184,235 164,260 144,235"/>
+    <polygon points="200,210 220,235 200,260 180,235"/>
+    <polygon points="236,210 256,235 236,260 216,235"/>
+  </g>
+  <!-- Bottom ribbed hem -->
+  <path d="M112 294 C156 302 244 302 288 294 L288 316 C244 324 156 324 112 316 Z" fill="#C7B39B" stroke="#6E5A45" stroke-width="2"/>
+</svg>

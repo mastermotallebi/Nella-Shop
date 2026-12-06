@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F6F1EA"/>
+  <ellipse cx="200" cy="350" rx="126" ry="15" fill="#E3D7C8"/>
+  <!-- Casual leather blazer -->
+  <path d="M148 82 L106 106 L68 274 L106 284 L130 176 L124 322 L198 326 L202 326 L276 322 L270 176 L294 284 L332 274 L294 106 L252 82 Z" fill="#362C25" stroke="#1E1814" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lapels -->
+  <path d="M148 82 L196 196 L160 202 L134 146 L148 124 Z" fill="#473A31" stroke="#1E1814" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M252 82 L204 196 L240 202 L266 146 L252 124 Z" fill="#473A31" stroke="#1E1814" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Inner lining -->
+  <path d="M154 82 L200 192 L246 82 Z" fill="#5A4B40"/>
+  <!-- Center seam & buttons -->
+  <line x1="200" y1="194" x2="200" y2="325" stroke="#1E1814" stroke-width="2.5"/>
+  <circle cx="190" cy="222" r="5" fill="#A68B6B" stroke="#1E1814" stroke-width="1.5"/>
+  <circle cx="190" cy="258" r="5" fill="#A68B6B" stroke="#1E1814" stroke-width="1.5"/>
+  <!-- Welt pockets -->
+  <path d="M138 256 L176 256" stroke="#1E1814" stroke-width="3" stroke-linecap="round"/>
+  <path d="M224 256 L262 256" stroke="#1E1814" stroke-width="3" stroke-linecap="round"/>
+</svg>
